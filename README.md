@@ -1,185 +1,152 @@
-<p align="center">
-  <a href="http://www.bagisto.com">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/bagisto/temp-media/0b0984778fae92633f57e625c5494ead1fe320c3/dark-logo-P5H7MBtx.svg">
-      <source media="(prefers-color-scheme: light)" srcset="https://bagisto.com/wp-content/themes/bagisto/images/logo.png">
-      <img src="https://bagisto.com/wp-content/themes/bagisto/images/logo.png" alt="Bagisto logo">
-    </picture>
-  </a>
-</p>
-
-<p align="center">
-    <a href="https://packagist.org/packages/bagisto/bagisto"><img src="https://poser.pugx.org/bagisto/bagisto/d/total.svg" alt="Total Downloads"></a>
-    <a href="https://packagist.org/packages/bagisto/bagisto"><img src="https://poser.pugx.org/bagisto/bagisto/v/stable.svg" alt="Latest Stable Version"></a>
-    <a href="https://packagist.org/packages/bagisto/bagisto"><img src="https://poser.pugx.org/bagisto/bagisto/license.svg" alt="License"></a>
-    <a href="#backers"><img src="https://opencollective.com/bagisto/backers/badge.svg" alt="Backers on Open Collective"></a>
-    <a href="#sponsors"><img src="https://opencollective.com/bagisto/sponsors/badge.svg" alt="Sponsors on Open Collective"></a>
-    <a href="https://www.codetriage.com/bagisto/bagisto"><img src="https://www.codetriage.com/bagisto/bagisto/badges/users.svg" alt="Open Source Helpers"></a>
-</p>
-
-<p align="center">
-    <a href="https://twitter.com/intent/follow?screen_name=bagistoshop"><img src="https://img.shields.io/twitter/follow/bagistoshop?style=social"></a>
-    <a href="https://www.youtube.com/channel/UCbrfqnhyiDv-bb9QuZtonYQ"><img src="https://img.shields.io/youtube/channel/subscribers/UCbrfqnhyiDv-bb9QuZtonYQ?style=social"></a>
-</p>
-
-<p align="center">
-    ➡️ <a href="https://bagisto.com/en/">Website</a> | <a href="https://devdocs.bagisto.com/">Documentation</a> | <a href="https://devdocs.bagisto.com/2.3/introduction/installation.html#installation">Installation Guide</a> | <a href="https://devdocs.bagisto.com/2.3/introduction/docker.html">Docker Installation</a>  | <a href="https://forums.bagisto.com/">Forums</a> | <a href="https://www.facebook.com/groups/bagisto/">Community</a> ⬅️
-</p>
-
-<p align="center">
-    <img src="https://flagicons.lipis.dev/flags/4x3/sa.svg" alt="Arabic" width="24" style="display:block; margin:6px auto;">
-    <img src="https://flagicons.lipis.dev/flags/4x3/bd.svg" alt="Bengali" width="24" style="display:block; margin:6px auto;">
-    <img src="https://flagicons.lipis.dev/flags/4x3/es-ct.svg" alt="Catalan" width="24" style="display:block; margin:6px auto;">
-    <img src="https://flagicons.lipis.dev/flags/4x3/de.svg" alt="German" width="24" style="display:block; margin:6px auto;">
-    <img src="https://flagicons.lipis.dev/flags/4x3/us.svg" alt="English" width="24" style="display:block; margin:6px auto;">
-    <img src="https://flagicons.lipis.dev/flags/4x3/es.svg" alt="Spanish" width="24" style="display:block; margin:6px auto;">
-    <img src="https://flagicons.lipis.dev/flags/4x3/ir.svg" alt="Persian" width="24" style="display:block; margin:6px auto;">
-    <img src="https://flagicons.lipis.dev/flags/4x3/fr.svg" alt="French" width="24" style="display:block; margin:6px auto;">
-    <img src="https://flagicons.lipis.dev/flags/4x3/il.svg" alt="Hebrew" width="24" style="display:block; margin:6px auto;">
-    <img src="https://flagicons.lipis.dev/flags/4x3/in.svg" alt="Hindi" width="24" style="display:block; margin:6px auto;">
-    <img src="https://flagicons.lipis.dev/flags/4x3/id.svg" alt="Indonesian" width="24" style="display:block; margin:6px auto;">
-    <img src="https://flagicons.lipis.dev/flags/4x3/it.svg" alt="Italian" width="24" style="display:block; margin:6px auto;">
-    <img src="https://flagicons.lipis.dev/flags/4x3/jp.svg" alt="Japanese" width="24" style="display:block; margin:6px auto;">
-    <img src="https://flagicons.lipis.dev/flags/4x3/nl.svg" alt="Dutch" width="24" style="display:block; margin:6px auto;">
-    <img src="https://flagicons.lipis.dev/flags/4x3/pl.svg" alt="Polish" width="24" style="display:block; margin:6px auto;">
-    <img src="https://flagicons.lipis.dev/flags/4x3/br.svg" alt="Portuguese (Brazil)" width="24" style="display:block; margin:6px auto;">
-    <img src="https://flagicons.lipis.dev/flags/4x3/ro.svg" alt="Romanian" width="24" style="display:block; margin:6px auto;">
-    <img src="https://flagicons.lipis.dev/flags/4x3/ru.svg" alt="Russian" width="24" style="display:block; margin:6px auto;">
-    <img src="https://flagicons.lipis.dev/flags/4x3/lk.svg" alt="Sinhalese" width="24" style="display:block; margin:6px auto;">
-    <img src="https://flagicons.lipis.dev/flags/4x3/tr.svg" alt="Turkish" width="24" style="display:block; margin:6px auto;">
-    <img src="https://flagicons.lipis.dev/flags/4x3/ua.svg" alt="Ukrainian" width="24" style="display:block; margin:6px auto;">
-    <img src="https://flagicons.lipis.dev/flags/4x3/cn.svg" alt="Chinese (Simplified)" width="24" style="display:block; margin:6px auto;">
-</p>
-
-<a href="https://www.youtube.com/watch?v=OHbte7hdxYU">
-    <img class="flag-img" src="https://raw.githubusercontent.com/bagisto/temp-media/master/bagisto-featured.png" alt="Chinese" width="100%">
-</a>
-
-# Introduction
-
-Bagisto is an opensource [laravel eCommerce](https://www.bagisto.com/) framework built on some of the hottest technologies such as [Laravel](https://laravel.com/) (a [PHP](https://secure.php.net/) framework) and [Vue.js](https://vuejs.org/) a progressive Javascript framework.
-
-Bagisto can help you cut down your time, cost, and workforce for building online stores or migrating from physical stores to the ever-demanding online world. Your business—whether small or huge—can benefit. The best part, it's straightforward to set it up!
-
-![Repo Stats](https://raw.githubusercontent.com/bagisto/temp-media/master/stats.webp)
-
-# Getting Started
-
-![Getting Started](https://raw.githubusercontent.com/bagisto/temp-media/master/geting-starded.png)
-
-[Install Bagisto](https://devdocs.bagisto.com/2.3/introduction/installation.html#install-using-gui-installer) with or without Composer (Check [Requirement Details](https://bagisto.com/en/download/))
-
-Follow the [Getting Started with Bagisto](https://www.youtube.com/watch?v=s_DhQrjK8Tw&list=PLe30vg_FG4OS3BU8rHUKQZ2mnX45xwSMc) Tutorial
-
-You can browse through the Free [Live Demo](https://demo.bagisto.com/)
-
-## ☁️ Cloud Installation via Amazon AMI
-
-You can also deploy Bagisto quickly using our pre-configured Amazon Machine Image (AMI) available on the AWS Marketplace:
-
-👉 [**Launch Bagisto on AWS**](https://aws.amazon.com/marketplace/pp/prodview-r3xv62axcqkpa)
-
-This AMI allows you to get started with Bagisto on a cloud environment without manual setup. Ideal for scalable production or testing environments.
-
-# Accelerate Your Online Store Launch with the Bagisto Starter Pack!
-
-Empower your e-commerce journey with the [Bagisto Starter Pack](https://store.webkul.com/bagisto-starter-pack.html), streamlining setup and integration for a seamless online store launch. Get ready to unlock success in the digital marketplace! 
-
-# Open Source B2B eCommerce Platform
-
-The [B2B eCommerce Platform](https://bagisto.com/en/b2b-commerce-platform/) enhances your Bagisto store with advanced Business-to-Business (B2B) features. It enables company-based purchasing, multi-user access, quote negotiation, and procurement management — empowering businesses to handle B2B workflows efficiently within a single platform.
-
-![Bagisto B2B Ecommerce Image](https://github.com/bagisto/temp-media/blob/master/intro-banner.webp)
-
-# Multi Vendor Marketplace
-
-[Multi Vendor Marketplace](https://bagisto.com/en/laravel-multi-vendor-marketplace/) transforms a standard store into a complete marketplace, allowing the admin to manage sellers, commissions, product approvals, and order handling, while giving vendors a dedicated dashboard to manage their catalog, orders, and transactions.
-
-![Multi Vendor Marketplace Image](https://github.com/bagisto/temp-media/blob/master/multi-vendor-marketplace.webp)
-
-# Multi Tenant eCommerce
-
-[Multi Tenant eCommerce](https://bagisto.com/en/laravel-multi-tenant-saas/) in Bagisto allows businesses to build a SaaS-based marketplace platform where multiple vendors or merchants can create and manage their own individual stores under a single system.
-
-![Multi Tenant eCommerce Image](https://github.com/bagisto/temp-media/blob/master/multi-tenant.webp)
-
-# POS 
-
-[Point of Sale](https://bagisto.com/en/laravel-pos/) system manages retail operations efficiently, handling inventory management and fast customer checkout for your store.
-
-![POS Image](https://github.com/bagisto/temp-media/blob/master/pos.webp)
-
-# Headless Commerce
-
-The power of headless laravel commerce now comes to Bagisto enabling you to experience seamless and easily scalable storefront performance. Backed by some of the hottest tech stacks, Bagisto commerce can now be used to build powerful headless commerce solutions offering blazing-fast speed and easy customization powered by Next.js
-
-## Next.js Commerce
-
-![Next.js Logo](https://raw.githubusercontent.com/bagisto/temp-media/master/next.png)
-
-Develop and deploy your next headless commerce storefronts with Next JS and Bagisto: [https://github.com/bagisto/nextjs-commerce](https://github.com/bagisto/nextjs-commerce)
-
-# Open Source Mobile eCommerce
-
-Revolutionize Your Online Store with Bagisto's Open Source eCommerce Mobile 
-
-![Mobile View Example Screens](https://raw.githubusercontent.com/bagisto/temp-media/master/open-source-ecommerce-mobile.png)
-
-Mobile eCommerce powered by Flutter & Laravel: https://github.com/bagisto/opensource-ecommerce-mobile-app
-
-# AI Powered eCommerce
-
-You can integrate popular large language models like GPT-5, Gemini 3, Mistral, and LLaMA 4, Grok (xAI),GLM 4.6,Kimi-K2, Qwen 3, Deepseek etc to build [AI-powered eCommerce](https://bagisto.com/en/extensions/laravel-chatbot-using-openai-chatgpt-llm/) applications with Bagisto. Some of the popular use cases where you can make use of LLMs to build AI apps are chatbot, automated product descriptions, customer support, search, and recommendations.
-
-![AI Powered eCommerce Examples](https://raw.githubusercontent.com/bagisto/temp-media/master/ai_powered_ecommerce.png)
-
-You can incorporate LLM API with your bagisto applications to send and receive queries and ensure proper error handling and rate limiting to prevent overuse of the API
-
-# Decentralised eCommerce
-
-Build [decentralised applications](https://bagisto.com/en/services/blockchain-commerce/) with Bagisto on popular blockchains like Ethereum and Solana by integrating smart contracts with the eCommerce platform. You can have decentralised marketplaces, [NFT marketplaces](https://bagisto.com/en/nft-marketplace/), and decentralised e-signing with the laravel eCommerce system.
-
-![Decentralized Ecommerce Example Screens](https://raw.githubusercontent.com/bagisto/temp-media/master/decentralised-ecommerce.png)
-
-# Commerce For Every Need
-
-![Commerce Store Examples](https://raw.githubusercontent.com/bagisto/temp-media/master/every-need.png)
-
-With Bagisto, you can easily create use cases for various commerce needs like Marketplaces, PWA, Native Mobile Apps, Multi-Tenants systems, Blockchain and many more.
-
-# Built In Extensions
-
-![200+ Prebuilt Extensions](https://raw.githubusercontent.com/bagisto/temp-media/master/built_in_extension.png)
-
-Make use of 100+ Bagisto pre-built extensions from [Bagisto Extension Markeptlace](https://bagisto.com/en/extensions/)
-
-# Community
-
-![Forum and Facebook Communities](https://raw.githubusercontent.com/bagisto/temp-media/master/community.png)
-
-Get Bagisto support on [Facebook Group](https://www.facebook.com/groups/bagisto) and [Forum](https://forums.bagisto.com/)
-Would like to help us build the most developer-friendly E-Commerce platform? Start by reading our [Contributing Guide](https://github.com/bagisto/bagisto/blob/master/.github/CONTRIBUTING.md)!
-
-# License
-Bagisto is a fully open-source Laravel eCommerce framework that will always remain free under the [MIT License](https://github.com/bagisto/bagisto/blob/2.4/LICENSE).
-
-# Security Vulnerabilities
-If you think that you have found a security issue in Bagisto, please do not use the issue tracker and do not post it publicly. Instead, all security issues must be sent to [mailto:support@bagisto.com](mailto:support@bagisto.com).
-
-# Contributors
-
-This project is on [Open Collective](https://opencollective.com/bagisto), and it exists thanks to the people who contribute.
-
-<a href="https://github.com/bagisto/bagisto/graphs/contributors"><img src="https://opencollective.com/bagisto/contributors.svg?width=890&button=false"/></a>
-
-# Backers
-
-Thank you to all our backers! 🙏
-
-<a href="https://opencollective.com/bagisto" target="_blank"><img src="https://opencollective.com/bagisto/backers.svg?width=890"></a>
-
-# Sponsors
-
-Support this project by becoming a sponsor. Your logo will show up here with a link to your website.
-
-<a href="https://opencollective.com/bagisto" target="_blank"><img src="https://opencollective.com/bagisto/sponsors.svg?width=890&isActive=true"></a>
+# Toko Baju Bagisto
+
+Toko Baju Bagisto adalah platform e-commerce khusus penjualan pakaian (toko baju) yang dibangun di atas framework **Laravel 12** dan sistem open-source e-commerce **Bagisto 2.4.x**. Proyek ini dioptimalkan untuk performa tinggi, kemudahan kustomisasi, dan pengembangan lokal yang efisien menggunakan **Laravel Sail (Docker)**.
+
+---
+
+## 🚀 Fitur Utama
+*   **Storefront & Admin Panel Modern**: Tampilan responsif dan intuitif untuk pembeli serta sistem manajemen inventaris yang kuat untuk admin.
+*   **Arsitektur Modular (Concord Module System)**: Pemisahan logika bisnis ke dalam paket-paket (*packages*) di bawah namespace `Webkul`.
+*   **Dukungan Multi-bahasa & Mata Uang**: Menyediakan 21 bahasa bawaan termasuk Bahasa Indonesia.
+*   **Docker Ready (Laravel Sail)**: Terintegrasi dengan MySQL 8, Redis, Elasticsearch 7.17 (untuk pencarian katalog super cepat), Kibana, dan Mailpit.
+*   **Fitur E-Commerce Lengkap**: Sistem EAV (Entity-Attribute-Value), diskon belanja (Cart & Catalog Rules), manajemen inventaris multi-gudang, manajemen pelanggan, checkout, dan integrasi pembayaran (Stripe, PayPal, Razorpay, dll).
+
+---
+
+## 📁 Struktur Folder Proyek
+Setiap paket fitur utama di-load secara modular dari direktori `packages/Webkul/`:
+*   `packages/Webkul/Admin`: Logika kontrol, views, dan datagrid untuk dashboard Admin.
+*   `packages/Webkul/Shop`: Tampilan toko online bagi pelanggan (storefront).
+*   `packages/Webkul/Core`: Helper, model inti, listener, dan pertukaran nilai mata uang.
+*   `packages/Webkul/Product`: Tipe produk, indexer pencarian, dan manajemen katalog.
+*   `packages/Webkul/Sales`: Manajemen pemesanan, invoice, pengiriman (*shipments*), dan refund.
+
+---
+
+## 🛠️ Prasyarat
+Sebelum memulai, pastikan perangkat lokal Anda telah terpasang:
+*   [Docker Desktop](https://www.docker.com/products/docker-desktop/) (Direkomendasikan untuk Windows/macOS) atau Docker Engine & Docker Compose (untuk Linux).
+*   [Node.js](https://nodejs.org/) v18+ dan NPM (opsional jika menggunakan Node dari dalam container Sail).
+*   [Git](https://git-scm.com/).
+
+---
+
+## ⚙️ Panduan Instalasi Lokal (Menggunakan Laravel Sail)
+
+Ikuti langkah-langkah di bawah ini untuk menjalankan proyek pertama kali di lingkungan lokal Anda:
+
+### 1. Kloning Repository
+```bash
+git clone https://github.com/NeiaKI/toko-baju-bagisto.git
+cd toko-baju-bagisto
+```
+
+### 2. Salin Konfigurasi Environment
+Salin file contoh konfigurasi `.env.example` menjadi `.env`:
+```bash
+cp .env.example .env
+```
+*(Sesuaikan detail koneksi database, port, dan variabel lingkungan lainnya jika diperlukan).*
+
+### 3. Instal Dependensi PHP (Composer)
+Gunakan container Docker sementara untuk menginstal dependensi Composer tanpa memerlukan PHP lokal:
+```bash
+docker run --rm \
+    -u "$(id -u):$(id -g)" \
+    -v "$(pwd):/var/www/html" \
+    -w /var/www/html \
+    laravelsail/php8.3-composer:latest \
+    composer install --ignore-platform-reqs
+```
+
+### 4. Jalankan Laravel Sail
+Mulai kontainer Docker di latar belakang (*detached mode*):
+```bash
+./vendor/bin/sail up -d
+```
+*(Jika ingin mempermudah pemanggilan, Anda bisa membuat alias: `alias sail="./vendor/bin/sail"`).*
+
+### 5. Generate Application Key
+```bash
+./vendor/bin/sail artisan key:generate
+```
+
+### 6. Instal Bagisto & Seed Database
+Jalankan proses instalasi Bagisto bawaan untuk membuat tabel database dan mengisi data dasar (*seeds*):
+```bash
+./vendor/bin/sail artisan bagisto:install
+```
+*Atau lakukan migrasi dan seeding standar secara manual jika database sudah terkonfigurasi:*
+```bash
+./vendor/bin/sail artisan migrate --seed
+```
+
+### 7. Buat Symbolic Link untuk Storage
+```bash
+./vendor/bin/sail artisan storage:link
+```
+
+---
+
+## 🎨 Kompilasi Frontend Assets (Vite)
+
+Aset frontend untuk Admin dan Shop dikelola menggunakan Vite dari masing-masing paket.
+
+### Membangun Aset untuk Produksi (Production Build)
+
+**Untuk Halaman Admin:**
+```bash
+cd packages/Webkul/Admin
+npm install
+npm run build
+cd ../../..
+```
+
+**Untuk Halaman Shop (Toko Online):**
+```bash
+cd packages/Webkul/Shop
+npm install
+npm run build
+cd ../../..
+```
+
+### Menjalankan Server Pengembangan (Hot Module Replacement / HMR)
+Saat melakukan modifikasi kode frontend (CSS/JS/Vue), jalankan dev server dari direktori paket masing-masing:
+```bash
+# Untuk dev server Toko Online (Shop)
+cd packages/Webkul/Shop
+npm run dev
+
+# Untuk dev server Admin Panel
+cd packages/Webkul/Admin
+npm run dev
+```
+
+---
+
+## 🧪 Pengujian & Standar Gaya Kode
+
+### 1. Menjalankan Unit/Feature Tests (Pest PHP)
+Untuk memastikan seluruh fitur berjalan dengan benar, jalankan Pest testing suite melalui Sail:
+```bash
+./vendor/bin/sail artisan test --compact
+```
+Atau jalankan spesifik untuk paket tertentu:
+```bash
+./vendor/bin/sail artisan test --compact packages/Webkul/Admin/tests
+```
+
+### 2. Memeriksa & Memperbaiki Gaya Kode (Laravel Pint)
+Proyek ini menggunakan Laravel Pint untuk menjaga kerapian kode. Gunakan perintah berikut sebelum melakukan komit:
+```bash
+# Memperbaiki gaya kode pada file yang diubah saja
+./vendor/bin/sail bin pint --dirty
+
+# Memeriksa seluruh gaya kode proyek
+./vendor/bin/sail bin pint --test
+```
+
+---
+
+## 📄 Lisensi
+Toko Baju Bagisto didistribusikan di bawah lisensi **MIT**. Anda bebas menggunakan, memodifikasi, dan mendistribusikannya kembali.
