@@ -3,7 +3,10 @@
     "type": "module",
     "scripts": {
         "dev": "vite",
-        "build": "vite build"
+        "build": "vite build",
+        "build:admin": "npm --prefix packages/Webkul/Admin install && npm --prefix packages/Webkul/Admin run build",
+        "build:shop": "npm --prefix packages/Webkul/Shop install && npm --prefix packages/Webkul/Shop run build",
+        "build:all": "npm run build && npm run build:admin && npm run build:shop"
     },
     "devDependencies": {
         "@playwright/test": "^1.58.1",
